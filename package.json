@@ -18,13 +18,13 @@
   "type": "module",
   "main": "index.js",
   "engines": {
-    "homebridge": "^2.4.0",
+    "homebridge": "^2.5.1",
     "node": "^26||^24||^22",
     "otgw": "5.8"
   },
   "dependencies": {
-    "homebridge-lib": "~9.0.0-0",
-    "ws": "^8.22.0"
+    "homebridge-lib": "~9.0.2",
+    "ws": "^8.23.2"
   },
   "scripts": {
     "prepare": "standard",
